@@ -115,12 +115,6 @@ Depois, abra o arquivo `index.html` no navegador. No VS Code, também é possív
 
 > Use uma versão recente do navegador, pois o projeto depende de CSS Nesting e `:has()`.
 
-## 🔭 Próximos passos
-
-- [ ] Tornar o layout responsivo para tablets e celulares (hoje ele é pensado para telas de 1280px ou mais)
-- [ ] Criar as páginas das categorias e das notícias
-- [ ] Implementar o menu e a busca
-- [ ] Publicar com GitHub Pages
 
 ## 👤 Autor
 
