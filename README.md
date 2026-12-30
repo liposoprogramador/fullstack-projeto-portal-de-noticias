@@ -107,8 +107,8 @@ main {
 Não é preciso instalar dependências nem compilar nada.
 
 ```bash
-git clone https://github.com/liposoprogramador/PROJETO.git
-cd PROJETO
+git clone https://github.com/liposoprogramador/fullstack-projeto-portal-de-noticias.git
+cd fullstack-projeto-portal-de-noticias
 ```
 
 Depois, abra o arquivo `index.html` no navegador. No VS Code, também é possível usar a extensão **Live Server**.
